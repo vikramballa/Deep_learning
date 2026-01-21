@@ -1,0 +1,14 @@
+# system
+.DS_Store
+
+# data
+data/
+**/data/
+*.gz
+*.tar.gz
+
+# notebooks
+.ipynb_checkpoints/
+
+# python
+__pycache__/
